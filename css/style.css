@@ -1,0 +1,1079 @@
+/* ================= GLOBAL ================= */
+		body{
+			margin:0;
+			padding:0;
+			font-family: Arial, sans-serif;
+			background: #fff1f2; 
+			color: #881337; /* Dark Rose Text */
+		}
+
+/* ================= BACKGROUND ================= */
+		.menu-page{
+			background: #fff1f2 !important;
+			color: #881337;
+		}
+
+		.home{
+			background: #fff1f2 !important;
+			color: #881337;
+		}
+
+/* ================= NAVBAR ================= */
+		.logo-text{
+			position: absolute;
+			left: 20px; /* 👉 rapat kiri */
+			color: #e11d48;
+			font-weight: bold;
+			font-size:19px;
+		}
+
+		.navbar{
+			background: #ffffff;
+			padding:15px 0;
+			text-align:center;
+			position:sticky;
+			top:0;
+			z-index:1000;
+			border-bottom: 2px solid #fb7185;
+			box-shadow: 0 4px 6px -1px rgba(225, 29, 72, 0.1);
+		}
+
+		.navbar a{
+			color: #9f1239;
+			text-decoration:none;
+			margin:0 15px;
+			font-weight:500;
+			padding:8px 12px;
+			border-radius:8px;
+			transition:0.3s;
+		}
+
+		.navbar a:hover{
+			color: #e11d48;
+			background: rgba(251, 113, 133, 0.1);
+		}
+
+		.navbar a.active{
+			color: #ffffff;
+			background: #e11d48;
+		}
+
+/* ================= HERO ================= */
+		.hero{
+			height: 85vh;
+			display:flex;
+			flex-direction:column;
+			justify-content:center;
+			align-items:center;
+			text-align:center;
+			
+			background: linear-gradient(rgba(255, 241, 242, 0.8), rgba(255, 241, 242, 0.9)), url('../images/index.jpg');
+			background-size: cover;
+			background-position: center;
+			border-bottom: 1px solid rgba(225, 29, 72, 0.3);
+			color: #881337;
+		}
+
+		.hero h1{
+			font-size:42px;
+		}
+
+		.hero p{
+			margin:15px 0;
+		}
+
+/* ================= BUTTON ================= */
+		.order-btn{
+			background: #e11d48;
+			color: white;
+			padding:12px 25px;
+			text-decoration:none;
+			border-radius:10px;
+			font-weight:bold;
+			
+		}
+
+		.order-btn:hover{
+			background: #fb7185;
+			box-shadow: 0 10px 15px -3px rgba(225, 29, 72, 0.4);
+		}
+
+/* ============================= SIGNUP PAGE ============================= */
+		.signup-page{
+			background: #fff1f2;
+			display:flex;
+			justify-content:center;
+			align-items:center;
+			height:100vh;
+		}
+
+/* ============================= GLOBAL FIX ============================= */
+		*{
+			box-sizing: border-box;
+		}
+
+/* ============================= LOGIN PAGE ============================= */
+		body.login-page{
+			background: #fff1f2;
+			display:flex;
+			justify-content:center;
+			align-items:center;
+			height:100vh;
+			font-family: 'Inter', sans-serif;
+		}
+
+/* BOX */
+		.login-box{
+			background: #ffffff;
+			padding:35px;
+			border-radius:20px;
+			width:340px;
+			text-align:center;
+			color: #881337;
+			box-shadow: 0 20px 25px -5px rgba(225, 29, 72, 0.1);
+			border: 1px solid #fecdd3;
+		}
+
+/* TEXT */
+		.login-box h2{
+			margin-bottom:10px;
+		}
+
+		.login-box p{
+			color: #be123c;
+			font-size:14px;
+			margin-bottom:15px;
+		}
+
+/* FORM CENTER */
+		.login-box form{
+			display:flex;
+			flex-direction:column;
+			align-items:center;
+		}
+
+/* INPUT */
+		.login-box input{
+			width:100%;
+			max-width:280px;
+			padding:12px;
+			margin:10px auto;
+			border-radius:10px;
+			border: 1px solid #fecdd3;
+			background: #fff1f2;
+			color: #881337;
+			outline: none;
+			transition: all 0.3s ease;
+		}
+
+
+/* ICON MATA */
+
+		.password-box{
+			position: relative;
+			width: 100%;
+			max-width: 280px;
+		}
+
+		.password-box input{
+			width: 100%;
+			padding: 12px;
+			padding-right: 40px; /* ruang untuk icon */
+			border-radius: 10px;
+			border: 1px solid #fecdd3;
+			background: #fff1f2;
+			color: #881337;
+		}
+
+		.toggle-eye{
+			position: absolute;
+			right: 12px;
+			top: 50%;
+			transform: translateY(-50%);
+			cursor: pointer;
+			font-size: 16px;
+			color: #94a3b8;
+		}
+
+		.toggle-eye:hover{
+			color: #fb7185;
+		}
+
+/* TOGGLE EYE */
+		.toggle-eye{
+			position: absolute;
+			right: 12px;
+			top: 50%;
+			transform: translateY(-50%);
+			cursor: pointer;
+			font-size: 16px;
+			color: #94a3b8;
+		}
+
+		/* hover effect */
+		.toggle-eye:hover{
+			color: #fb7185;
+			transform: translateY(-50%);
+		}
+
+		/* click effect */
+		.toggle-eye:active{
+			transform: translateY(-50%) scale(0.9);
+		}
+
+		/* FOCUS EFFECT */
+		.login-box input:focus{
+			border-color: #e11d48;
+		}
+
+		.login-box button {
+			background: #e11d48;
+			color: white;
+			border: none;
+			padding: 12px 20px;
+			border-radius: 10px;
+			cursor: pointer;
+			width: 100%;
+			font-weight: bold;
+			transition: 0.3s;
+		}
+
+		/* BUTTON HOVER */
+		.login-box button:hover{
+			transform:translateY(-2px);
+			box-shadow: 0 10px 15px -3px rgba(225, 29, 72, 0.5);
+		}
+
+		/* LINK */
+		.login-box a{
+			color: #fb7185;
+			font-size:14px;
+			text-decoration: none;
+		}
+
+		.login-box a:hover{
+			text-decoration:underline;
+		}
+
+		/* ERROR */
+		.error{
+			color:#f87171;
+			margin-top:10px;
+			font-size:14px;
+		}
+
+		/* ============================= MENU ============================= */
+		.menu-title{
+			text-align:center;
+			margin-top:30px;
+			font-size:30px;
+		}
+
+		.menu-container{
+			display:flex;
+			justify-content:center;
+			gap:25px;
+			flex-wrap:wrap;
+			padding:40px;
+		}
+
+		.menu-card{
+			background: #ffffff;
+			border: 1px solid #fecdd3;
+			border-radius: 20px;
+			width:300px;
+			overflow:hidden;
+			color: #881337;
+			transition: all 0.3s ease;
+			box-shadow: 0 10px 15px -3px rgba(225, 29, 72, 0.1);
+		}
+
+		.menu-card:hover{
+			transform: translateY(-8px);
+			box-shadow: 0 20px 25px -5px rgba(225, 29, 72, 0.2);
+			border-color: #fb7185;
+		}
+
+		.menu-img{
+			width:100%;
+			height:180px;
+			object-fit: cover;
+		}
+
+		.menu-info{
+			padding:15px;
+			text-align:center;
+		}
+
+		.price{
+			color:#22c55e;
+			font-weight:bold;
+			margin:10px 0;
+			text-align:center;
+		}
+
+		.select-btn{
+			display:inline-block;
+			padding:8px 20px;
+			background:#ffe4e6;
+			color:#fff;
+			border-radius:8px;
+			cursor:pointer;
+			margin-top:10px;
+			transition:0.3s;
+			border:1px solid #fecdd3;
+		}
+
+		.select-btn input{
+			display:none;
+		}
+
+		.select-btn{
+			display:inline-block;
+			border-radius:8px;
+			overflow:hidden;
+		}
+
+		.select-btn span{
+			display:block;
+			padding:8px 20px;
+			background: #ffffff;
+			color:#be123c;
+			border-radius:8px;
+			transition:0.3s;
+			border: 1px solid #fecdd3;
+		}
+
+		.select-btn:hover span {
+			background: #fff1f2;
+			border-color: #fb7185;
+		}
+
+		/* hide checkbox */
+		.select-btn input{
+			display:none;
+		}
+
+		/* selected */
+		.select-btn input:checked + span{
+			background: #e11d48;
+			color: white;
+			border: 1px solid #e11d48;
+		}
+
+		/* hover */
+		.select-btn span:hover{
+			background: #fff1f2;
+			border-color: #e11d48;
+		}
+
+		
+		.order-btn-container{
+			text-align: center;
+			margin-top: -15px; /* adjust sini nak naik */
+			margin-bottom: 60px; /* 🔥 tambah jarak dengan footer */
+		}
+
+		.order-btn{
+			padding: 10px 25px;
+			background: #e11d48;
+			color: white;
+			border: none;
+			border-radius: 10px;
+			cursor: pointer;
+		}
+
+		/* ============================= ORDER PAGE (PREMIUM) ============================= */
+		/* ================= ORDER FORM FINAL (REPAIR + SAFE) ================= */
+
+		/* CONTAINER */
+		.order-container{
+			max-width:650px;
+			margin: 60px auto;
+			padding: 40px;
+			border-radius:24px;
+			background: #ffffff;
+			color: #881337;
+			border: 1px solid #fecdd3;
+		}
+
+		/* REMOVE GLOW BORDER RAINBOW */
+		.order-container::before{
+			display: none;
+		}
+
+		.order-form{
+			border-radius:20px;
+			display:grid;
+			grid-template-columns:1fr 1fr;
+			gap:20px;
+		}
+
+		/* FULL WIDTH */
+		.order-form .full{
+			grid-column:1 / 3;
+		}
+
+		/* LABEL */
+		.order-form label{
+			font-size:13px;
+			color:#be123c;
+			margin-bottom:5px;
+			display:block;
+			font-weight:500;
+		}
+
+		/* INPUT */
+		.order-form input,
+		.order-form textarea{
+			width:100%;
+			padding:12px;
+
+			border-radius:12px;
+			border: 1px solid #fecdd3;
+
+			background: #fff1f2;
+			color: #881337;
+			font-size: 14px;
+			outline:none;
+			transition:0.3s;
+		}
+
+		/* FOCUS (SATU SAHAJA - CLEAN) */
+		.order-form input:focus,
+		.order-form textarea:focus{
+			border-color: #e11d48;
+		}
+
+		/* TEXTAREA */
+		.order-form textarea{
+			height:60px;
+			resize:none;
+		}
+
+		/* BUTTON */
+		.submit-btn{
+			grid-column:1 / 3;
+
+			padding:14px;
+			border:none;
+			border-radius:14px;
+
+			background: #e11d48;
+			color: white;
+
+			font-weight: 600;
+			font-size:15px;
+
+			cursor:pointer;
+			transition:0.3s;
+		}
+
+		/* BUTTON ANIMATION */
+		.submit-btn::after{
+			content:"";
+			position:absolute;
+			top:0;
+			left:-100%;
+			width:100%;
+			height:100%;
+			
+			background: linear-gradient(120deg,transparent,rgba(255,255,255,0.4),transparent);
+			transition:0.5s;
+		}
+
+		.submit-btn:hover::after{
+			left:100%;
+		}
+
+		/* RESPONSIVE */
+		@media (max-width:600px){
+			.order-form{
+				grid-template-columns:1fr;
+			}
+
+			.order-form .full{
+				grid-column:1;
+			}
+		}
+
+
+
+
+
+
+
+		/* ======================== PAYMENT PAGE ============================*/
+		body.payment-page{
+			background: #fff1f2 !important; /* Latar belakang halaman pembayaran */
+			color: #881337 !important;
+		}
+
+		.payment-container {
+			max-width: 600px;
+			margin: 50px auto;
+			padding: 40px;
+			border-radius: 20px;
+			background: #ffffff !important; /* Kotak pembayaran putih */
+			border: 1px solid #fecdd3;
+			color: #881337;
+			box-shadow: 0 10px 15px -3px rgba(225, 29, 72, 0.1);
+		}
+
+		.payment-container h2, .payment-container h3, .payment-container label {
+			color: #e11d48 !important;
+		}
+
+		#bankBox {
+			background: #fff1f2;
+			border: 1px solid #fecdd3 !important;
+			color: #881337 !important;
+		}
+
+		.payment-form-group{
+			display:flex;
+			gap:20px;
+			margin-bottom:15px;
+		}
+
+		.payment-form-group div{
+			flex:1;
+		}
+
+		.payment-container label{
+			font-weight:bold;
+		}
+
+		.payment-container input,
+		.payment-container textarea{
+			width:100%;
+			padding:10px;
+			border-radius:8px;
+			border: 1px solid #fecdd3;
+			background: #fff1f2;
+			color: #881337;
+			margin-top:5px;
+		}
+
+		.payment-full{
+			width:100%;
+			margin-bottom:15px;
+		}
+
+		.payment-btn{
+			background: #e11d48;
+			color:white;
+			padding:12px;
+			border:none;
+			border-radius:10px;
+			width:100%;
+			font-size:16px;
+			cursor:pointer;
+			transition: 0.3s;
+		}
+
+		.payment-btn:hover {
+			background: #fb7185;
+		}
+
+		/* ===================== EDIT BAHAGIAN PAYMENT ADD TO CARD ===================== */
+		.form-container{
+			background: #ffffff;
+			color: #881337;
+			border-radius: 15px;
+			padding: 20px;
+			border: 1px solid #fecdd3;
+			box-shadow: 0 10px 15px -3px rgba(225, 29, 72, 0.05);
+		}
+
+		.form-container input,
+		.form-container textarea,
+		.form-container select{
+			background: #fff1f2;
+			border: 1px solid #fecdd3;
+			color: #881337;
+		}
+
+		.form-container input:focus,
+		.form-container textarea:focus,
+		.form-container select:focus{
+			border-color: #e11d48;
+			outline: none;
+		}
+
+		.payment-container label{
+			color: #be123c !important;
+			display: block;
+			margin-bottom: 5px;
+		}
+
+		.payment-container h2,
+		.payment-container h3{
+			color: #e11d48 !important;
+			text-align: center;
+		}
+
+		.payment-container p,
+		.payment-container span{
+			color: #881337;
+		}
+
+		/* ===================== RADIO BUTTON/QR PAYMENT ===================== */
+		.payment-fix{
+			display: block;
+		}
+
+		.payment-fix label{
+			display: block;
+			margin-bottom: 10px;
+		}
+
+		.payment-fix input[type="radio"]{
+			margin-right: 8px;
+		}
+
+		.qr-container{
+			display: flex;
+			gap: 20px;
+			margin-top: 10px;
+			flex-wrap: wrap;
+		}
+
+		.qr-item img{
+			width: 200px;   /* control size sini */
+			max-width: 100%;
+			border-radius: 10px;
+		}
+		/* ================= CONTACT PAGE (UPGRADE PREMIUM) ================= */
+
+		body.contact-page{
+			background: #fff1f2 !important; /* Latar belakang halaman Hubungi Kami */
+			color: #881337;
+			min-height:100vh;
+			padding:0;
+		}
+
+		.contact-wrapper{
+			padding:40px 20px;   /* 🔥 pindah sini */
+		}
+
+		/* HERO */
+		.contact-hero{
+			text-align:center;
+			max-width:800px;
+			margin:0 auto 50px;
+		}
+
+		.contact-hero h1{
+			font-size:42px;
+			margin-bottom:15px;
+		}
+
+		.contact-hero p{
+			color:#94a3b8;
+			line-height:1.6;
+		}
+
+		/* GRID */
+		.contact-container{
+			max-width:1100px;
+			margin:auto;
+			display:grid;
+			grid-template-columns: repeat(3, 1fr);
+			gap:25px;
+		}
+
+		/* CARD */
+		.contact-card{
+			background: #ffffff;
+			padding:25px;
+			border-radius:15px;
+
+			/* TEMA PINK */
+			border: 1px solid #fecdd3;
+
+			box-shadow: 0 10px 15px -3px rgba(225, 29, 72, 0.1);
+
+			/* 🔥 ANIMATION START */
+			opacity:0;
+			transform:translateY(30px);
+			animation:fadeUp 0.6s ease forwards;
+		}
+
+		/* ANIMATION DELAY */
+		.contact-card:nth-child(1){ animation-delay:0.1s; }
+		.contact-card:nth-child(2){ animation-delay:0.2s; }
+		.contact-card:nth-child(3){ animation-delay:0.3s; }
+		.contact-card:nth-child(4){ animation-delay:0.4s; }
+		.contact-card:nth-child(5){ animation-delay:0.5s; }
+
+		/* HOVER */
+		.contact-card:hover{
+			transform:translateY(-8px) scale(1.02);
+		}
+
+		/* TITLE */
+		.contact-card h3{
+			margin-bottom:10px;
+			font-size:18px;
+			color: #e11d48;
+		}
+
+		/* TEXT */
+		.contact-card p{
+			margin:5px 0;
+			color: #881337;
+		}
+
+		/* BUTTON */
+		.contact-card .btn{
+			display:inline-block;
+			margin-top:10px;
+			padding:10px 15px;
+			background: #e11d48;
+			color:white;
+			border-radius:8px;
+			text-decoration:none;
+			font-weight:bold;
+			transition:0.3s;
+		}
+
+		.contact-card .btn:hover{
+			background: #fb7185;
+		}
+
+		/* ANIMATION KEYFRAME */
+		@keyframes fadeUp{
+			to{
+				opacity:1;
+				transform:translateY(0);
+			}
+		}
+
+		/* RESPONSIVE */
+		@media (max-width:900px){
+			.contact-container{
+				grid-template-columns: repeat(2, 1fr);
+			}
+		}
+
+		@media (max-width:600px){
+			.contact-container{
+				grid-template-columns: 1fr;
+			}
+		}
+		/* ================= CONTACT FORM ================= */
+		.contact-form{
+			max-width:700px;
+			margin:30px auto;
+			background: #ffffff;
+			padding:25px;
+			border-radius:15px;
+			box-shadow: 0 10px 15px -3px rgba(225, 29, 72, 0.1);
+		}
+
+		/* GRID FORM */
+		.contact-form form{
+			display:grid;
+			grid-template-columns:1fr 1fr;
+			gap:15px 20px;
+		}
+
+		/* FULL WIDTH */
+		.contact-form .full{
+			grid-column:1 / 3;
+		}
+
+		/* LABEL */
+		.contact-form label{
+			font-size:14px;
+			color: #be123c;
+			display:block;
+			margin-bottom:5px;
+		}
+
+		/* INPUT */
+		.contact-form input,
+		.contact-form select,
+		.contact-form textarea{
+			width:100%;
+			padding:10px;
+			border-radius:8px;
+			border: 1px solid #fecdd3;
+			background: #fff1f2;
+			color: #881337;
+			outline:none;
+		}
+
+		/* TEXTAREA */
+		.contact-form textarea{
+			height:80px;
+		}
+
+		/* FOCUS */
+		.contact-form input:focus,
+		.contact-form textarea:focus,
+		.contact-form select:focus{
+			border-color: #e11d48;
+			box-shadow: 0 0 0 2px rgba(225, 29, 72, 0.2);
+		}
+
+		/* BUTTON */
+		.contact-form button{
+			grid-column:1 / 3;
+			padding:12px;
+			background: #e11d48;
+			color:white;
+			border:none;
+			border-radius:10px;
+			cursor:pointer;
+			font-weight:bold;
+			transition:0.3s;
+		}
+
+		.contact-form button:hover{
+			transform:translateY(-2px);
+			box-shadow: 0 10px 15px -3px rgba(225, 29, 72, 0.4);
+		}
+
+
+
+		/* ================= CUSTOMER FEEDBACK PAGE ================= */
+
+		.feedback-page{
+			background: #fff1f2 !important;
+			font-family: 'Inter', sans-serif;
+			color: #881337;
+			min-height: 100vh;   /* 👉 tambah ni */
+		}
+
+		/* Tajuk center */
+		.feedback-page h2{
+			text-align: center;
+			margin-bottom: 20px;
+		}
+
+		/* Table center */
+		.feedback-table{
+			border-collapse: collapse;
+			width: 90%;
+			margin: auto; /* 👉 ini penting (center) */
+			background: #ffffff;
+			border-radius: 10px;
+			overflow: hidden;
+			box-shadow: 0 10px 15px -3px rgba(225, 29, 72, 0.1);
+		}
+
+		/* Header */
+		.feedback-table th{
+			background: #fecdd3;
+			color: #9f1239;
+			padding: 14px;
+			text-align: center;
+		}
+
+		/* Data */
+		.feedback-table td{
+			padding: 12px;
+			text-align: center;
+			border-bottom: 1px solid #fff1f2;
+		}
+
+		/* Hover */
+		.feedback-table tr:hover{
+			background: #fff1f2;
+		}
+
+		/* Zebra */
+		.feedback-table tr:nth-child(even){
+			background: #fff5f6;
+		}
+
+		/* Jenis */
+		.cadangan{
+			color: #10b981;
+			font-weight: bold;
+		}
+
+		.aduan{
+			color: #ff4d4d;
+			font-weight: bold;
+		}
+
+
+
+		/* ================= ORDER HISTORY PAGE ================= */
+		.history-page{
+			background: #fff1f2 !important; /* Latar belakang halaman Sejarah */
+			color: #881337;
+			min-height:100vh;
+		}
+
+		/* TITLE */
+		.history-title{
+			text-align:center;
+			margin:30px 0;
+			font-size:32px;
+		}
+
+		/* TABLE CONTAINER */
+		.history-container{
+			width:90%;
+			margin:0 auto;
+			overflow-x:auto;
+		}
+
+		/* TABLE */
+		.history-table{
+			width:100%;
+			border-collapse:collapse;
+			background: #ffffff;
+			border-radius:15px;
+			overflow:hidden;
+			box-shadow: 0 10px 15px -3px rgba(225, 29, 72, 0.1);
+		}
+
+		/* HEADER */
+		.history-table th{
+			background: #fecdd3;
+			color: #9f1239;
+			padding:12px;
+			text-align:center;
+		}
+
+		/* ROW */
+		.history-table td{
+			padding:12px;
+			text-align:center;
+			border-bottom: 1px solid #fff1f2;
+		}
+
+		/* HOVER EFFECT */
+		.history-table tr:hover{
+			background: #fff1f2;
+		}
+
+		/* STATUS */
+		.status{
+			padding:6px 12px;
+			border-radius:8px;
+			font-size:13px;
+			font-weight:bold;
+		}
+
+		.status.pending{
+			background:#ef4444;
+			color:white;
+		}
+
+		.status.paid{
+			background:#22c55e;
+			color:white;
+		}
+
+
+
+		/* ================= RESET PASSWORD ================= */
+
+		body.reset-page{
+			margin:0;
+			padding:0;
+			font-family: 'Inter', sans-serif;
+			background: #fff1f2;
+			height:100vh;
+			display:flex;
+			justify-content:center;
+			align-items:center;
+		}
+
+		.form-container{
+			background: #ffffff;
+			padding:40px;
+			border-radius:20px;
+			width:350px;
+			border: 1px solid #fecdd3;
+			box-shadow: 0 10px 25px rgba(225, 29, 72, 0.1);
+			color: #881337;
+		}
+
+		.form-container h2{
+			text-align: center;
+			margin-bottom:25px;
+		}
+
+		.form-container label{
+			font-size:14px;
+			margin-bottom:5px;
+			display:block;
+		}
+
+		.form-container input{
+			width:100%;
+			padding:10px;
+			border-radius:10px;
+			border: 1px solid #fecdd3;
+			margin-bottom:15px;
+
+			background: #fff1f2;
+			color: #881337;
+		}
+
+		.form-container input:focus{
+			outline:none;
+			border-color: #e11d48;
+		}
+
+		.form-container button{
+			width:100%;
+			padding:10px;
+			border:none;
+			border-radius:10px;
+
+			background: #e11d48;
+			color: white;
+			font-weight:bold;
+			cursor:pointer;
+		}
+
+		.form-container button:hover{
+			background: #fb7185;
+		}
+
+		/* ================= FIX SELECT BUTTON SAHAJA ================= */
+
+		/* reset semua style lama */
+		.select-btn{
+			all: unset;
+			display:inline-block;
+			cursor:pointer;
+			margin-top:10px;
+		}
+
+		/* hide checkbox */
+		.select-btn input{
+			display:none;
+		}
+
+		/* button */
+		.select-btn span{
+			display:inline-block;
+			padding:8px 20px;
+			border-radius:8px;
+			border: 1px solid #fecdd3;
+			color: #be123c;
+			background: #ffffff;
+			transition:0.3s;
+		}
+
+		/* hover */
+		.select-btn span:hover{
+			background: #fff1f2;
+			border-color: #fb7185;
+		}
+
+		/* selected */
+		.select-btn input:checked + span{
+			background: #e11d48;
+			color: white;
+			border-color: #e11d48;
+		}
